@@ -1,0 +1,20 @@
+{
+  "name": "think-it-through",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Asks a person through one idea, problem or belief and returns one page in their words.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc -p .",
+    "evaluate": "node tests/evaluate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
