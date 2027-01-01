@@ -1,0 +1,20 @@
+{
+  "name": "compare-prototypes",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Settle an uncertain design choice with throwaway prototypes and a recorded prediction.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc -p .",
+    "evaluate": "node tests/evaluate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
